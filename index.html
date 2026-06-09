@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panasonic 國際牌 EH-SS85 圖文使用指南</title>
+<style>
+  :root{
+    --pink:#e8638c; --pink-soft:#fbe9f0; --pink-deep:#c8467a;
+    --blue:#5b9bd5; --blue-soft:#e6f1fb;
+    --gold:#e0a83d; --gold-soft:#fbf3e0;
+    --green:#5bb98c; --green-soft:#e6f7ef;
+    --cyan:#46b6c4; --cyan-soft:#e2f6f8;
+    --ink:#33323a; --muted:#7a7886; --line:#ece9f0;
+    --bg:#faf8fb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",-apple-system,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.75; padding:0 0 60px;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+
+  /* HERO */
+  header{
+    background:linear-gradient(135deg,#f7a6c4 0%,#e8638c 55%,#c8467a 100%);
+    color:#fff;text-align:center;padding:56px 20px 70px;position:relative;overflow:hidden;
+  }
+  header::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.25),transparent 45%)}
+  header .badge{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5);
+    padding:5px 16px;border-radius:30px;font-size:13px;letter-spacing:2px;margin-bottom:18px;position:relative;z-index:1}
+  header h1{font-size:34px;font-weight:800;letter-spacing:1px;position:relative;z-index:1}
+  header .sub{font-size:16px;opacity:.95;margin-top:10px;position:relative;z-index:1}
+  .device{font-size:74px;margin-bottom:6px;position:relative;z-index:1}
+
+  /* INTRO CARD */
+  .intro{background:#fff;border-radius:18px;box-shadow:0 8px 30px rgba(200,70,122,.10);
+    margin-top:-40px;padding:26px 28px;position:relative;z-index:2}
+  .intro h2{font-size:19px;color:var(--pink-deep);margin-bottom:8px}
+  .intro p{color:var(--muted);font-size:15px}
+  .specs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .spec{flex:1 1 140px;background:var(--pink-soft);border-radius:12px;padding:12px 14px;text-align:center}
+  .spec b{display:block;color:var(--pink-deep);font-size:15px}
+  .spec span{font-size:12px;color:var(--muted)}
+
+  h2.sec{font-size:23px;margin:46px 0 6px;display:flex;align-items:center;gap:10px}
+  h2.sec .ic{font-size:26px}
+  .sec-note{color:var(--muted);font-size:14px;margin-bottom:22px}
+
+  /* MODE CARDS */
+  .mode{background:#fff;border-radius:16px;padding:22px 24px;margin-bottom:18px;
+    box-shadow:0 4px 16px rgba(0,0,0,.05);border-left:6px solid var(--pink);position:relative}
+  .mode .head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+  .mode .glyph{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;
+    justify-content:center;font-size:28px;flex-shrink:0}
+  .mode .titles h3{font-size:19px}
+  .mode .titles .en{font-size:12px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+  .mode .time{margin-left:auto;background:#f3f1f6;color:var(--ink);font-size:13px;font-weight:700;
+    padding:5px 12px;border-radius:20px;white-space:nowrap}
+  .mode ul{list-style:none;margin-top:4px}
+  .mode li{padding-left:22px;position:relative;font-size:15px;margin:5px 0}
+  .mode li::before{content:"";position:absolute;left:4px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--pink)}
+  .mode .tip{margin-top:12px;background:var(--pink-soft);border-radius:10px;padding:9px 14px;font-size:13.5px;color:var(--pink-deep)}
+
+  /* color variants */
+  .m-clean{border-color:var(--pink)}     .m-clean .glyph{background:var(--pink-soft)}     .m-clean li::before{background:var(--pink)}     .m-clean .tip{background:var(--pink-soft);color:var(--pink-deep)}
+  .m-boost{border-color:#d96cd9}         .m-boost .glyph{background:#f7e6f7}             .m-boost li::before{background:#d96cd9}          .m-boost .tip{background:#f7e6f7;color:#a23ba2}
+  .m-moist{border-color:var(--green)}    .m-moist .glyph{background:var(--green-soft)}    .m-moist li::before{background:var(--green)}    .m-moist .tip{background:var(--green-soft);color:#338a63}
+  .m-bright{border-color:var(--gold)}    .m-bright .glyph{background:var(--gold-soft)}    .m-bright li::before{background:var(--gold)}    .m-bright .tip{background:var(--gold-soft);color:#a9791e}
+  .m-cool{border-color:var(--cyan)}      .m-cool .glyph{background:var(--cyan-soft)}      .m-cool li::before{background:var(--cyan)}      .m-cool .tip{background:var(--cyan-soft);color:#2e8d99}
+
+  /* AUX */
+  .aux-grid{display:flex;flex-wrap:wrap;gap:14px}
+  .aux{flex:1 1 230px;background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .aux .ic{font-size:30px}
+  .aux h4{font-size:16px;margin:8px 0 4px}
+  .aux p{font-size:13.5px;color:var(--muted)}
+  .levels{display:flex;gap:6px;margin-top:10px}
+  .lv{flex:1;text-align:center;background:#f3f1f6;border-radius:8px;padding:6px 2px;font-size:12px;font-weight:700}
+  .lv.hot{background:#ffe3e3;color:#d24b4b}
+
+  /* FLOW */
+  .flow{background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 16px rgba(0,0,0,.05);margin-bottom:18px}
+  .flow .ft{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:800;margin-bottom:16px}
+  .flow .ft.night{color:#6a5acd}.flow .ft.morn{color:var(--gold)}
+  .chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+  .step{flex:1 1 0;min-width:120px;background:var(--bg);border-radius:12px;padding:14px 10px;text-align:center;position:relative}
+  .step .n{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--pink-deep);color:#fff;
+    font-size:11px;font-weight:700;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .step .e{font-size:26px;display:block;margin:6px 0 4px}
+  .step b{font-size:14px;display:block}
+  .step span{font-size:11.5px;color:var(--muted)}
+  .arrow{display:flex;align-items:center;color:var(--pink);font-size:22px;font-weight:700}
+  @media(max-width:640px){.chain{flex-direction:column}.arrow{transform:rotate(90deg);justify-content:center}.step{min-width:0}}
+
+  /* CHARGE + NOTES */
+  .panel{background:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 4px 16px rgba(0,0,0,.05);margin-bottom:18px}
+  .panel h3{font-size:17px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .kv{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+  .kv:last-child{border:0}
+  .kv .k{flex:0 0 110px;color:var(--muted)}
+  .warn li{list-style:none;padding-left:26px;position:relative;margin:8px 0;font-size:14.5px}
+  .warn li::before{content:"⚠️";position:absolute;left:0;top:0}
+
+  footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:40px;line-height:2}
+  footer a{color:var(--pink-deep);text-decoration:none}
+  .op{background:#fff;border:2px dashed var(--pink);border-radius:14px;padding:16px 20px;margin:20px 0;font-size:14.5px}
+  .op b{color:var(--pink-deep)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="device">💆‍♀️</div>
+  <div class="badge">PANASONIC · IONBOOST MULTI EX</div>
+  <h1>國際牌 EH-SS85 圖文使用指南</h1>
+  <div class="sub">離子導入美容儀 ｜ 5 大模式・3 種輔助・串聯保養全攻略</div>
+</header>
+
+<div class="wrap">
+
+  <div class="intro">
+    <h2>這台是什麼？</h2>
+    <p>EH-SS85 是 Panasonic 高階「離子導入美容儀」。透過 <b>Power Boost 技術</b>，可在約 3 秒內把保養成分送進角質層，玻尿酸滲透力比手塗提升約 <b>12 倍</b>；並具備雙波形 <b>Dual Dynamic EMS</b> 拉提肌肉。最大優點：<b>不必買專用保養品</b>，搭配你平常用的化妝水／精華即可。</p>
+    <div class="specs">
+      <div class="spec"><b>5 種模式</b><span>清潔／導入／保濕／亮白／冷卻</span></div>
+      <div class="spec"><b>全機防水</b><span>可帶進浴室使用</span></div>
+      <div class="spec"><b>100–240V</b><span>全球電壓・可出國用</span></div>
+      <div class="spec"><b>充電約 3 hr</b><span>一週約充 2 次</span></div>
+    </div>
+  </div>
+
+  <!-- 基本操作 -->
+  <h2 class="sec"><span class="ic">🎛️</span>基本按鍵操作</h2>
+  <p class="sec-note">機身設計極簡，主要靠中央的 MODE 鍵切換。</p>
+  <div class="op">
+    <p>① <b>短按 MODE 鍵</b>：依序切換 CLEAN → BOOST → MOIST → BRIGHT UP → COOL 各模式。</p>
+    <p>② <b>長按 MODE 鍵</b>：關機。</p>
+    <p>③ <b>調整輔助強度</b>：在保濕／亮白模式下，可開關 EMS、離子，並調整溫感三段（弱→中→強，38℃／42℃／46℃）。</p>
+    <p>④ <b>感應啟動</b>：手握住背面金屬感應條才會通電，手一離開即自動停止，安全又省電。</p>
+  </div>
+
+  <!-- 五大模式 -->
+  <h2 class="sec"><span class="ic">✨</span>五大模式詳解</h2>
+  <p class="sec-note">每個模式都可單獨使用，時間也不一定要做滿；建議滑動方向「由下往上、由內往外」拉提。</p>
+
+  <div class="mode m-clean">
+    <div class="head">
+      <div class="glyph">🧼</div>
+      <div class="titles"><h3>① CLEAN 清潔（導出）</h3><div class="en">Clean</div></div>
+      <div class="time">⏱ 約 3 分鐘</div>
+    </div>
+    <ul>
+      <li>正面套上<b>化妝棉</b>，用磁環扣住固定。</li>
+      <li>化妝棉沾濕清潔型化妝水後，由下往上滑動。</li>
+      <li>結合<b>離子導出＋溫感＋微振動</b>，帶出毛孔殘留髒污與彩妝。</li>
+      <li>為後續導入保養「先清通道、打底」。</li>
+    </ul>
+    <div class="tip">💡 溫感、離子可調至最強；建議洗臉後第一步使用。</div>
+  </div>
+
+  <div class="mode m-boost">
+    <div class="head">
+      <div class="glyph">🔴</div>
+      <div class="titles"><h3>② BOOST 導入（LED 紅光）</h3><div class="en">Boost</div></div>
+      <div class="time">⏱ 約 2 分鐘</div>
+    </div>
+    <ul>
+      <li>翻到<b>背面的紅光感應頭</b>，貼著臉部緩慢移動。</li>
+      <li>以 LED 紅光為肌膚「開闢美肌通道」。</li>
+      <li>讓接下來的保濕／亮白成分更容易被吸收。</li>
+    </ul>
+    <div class="tip">💡 這是承先啟後的關鍵步驟：清潔後、保養前使用。</div>
+  </div>
+
+  <div class="mode m-moist">
+    <div class="head">
+      <div class="glyph">💧</div>
+      <div class="titles"><h3>③ MOIST 保濕</h3><div class="en">Moist</div></div>
+      <div class="time">⏱ 約 3 分鐘</div>
+    </div>
+    <ul>
+      <li>塗上你平常用的<b>化妝水／精華／面膜精華液</b>。</li>
+      <li>可搭配 <b>EMS 肌肉訓練</b> 與 <b>溫感</b> 輔助一起使用。</li>
+      <li>強度可選中段或最強，<b>可天天使用</b>。</li>
+    </ul>
+    <div class="tip">💡 想拉提緊緻就開 EMS；想加強滲透就開溫感。</div>
+  </div>
+
+  <div class="mode m-bright">
+    <div class="head">
+      <div class="glyph">🌟</div>
+      <div class="titles"><h3>④ BRIGHT UP 亮白</h3><div class="en">Bright Up</div></div>
+      <div class="time">⏱ 約 3 分鐘</div>
+    </div>
+    <ul>
+      <li>最佳搭配<b>含維他命 C 的保養品</b>。</li>
+      <li>同樣可開啟 EMS、離子、溫感輔助。</li>
+      <li>提升膚色透亮、勻淨感。</li>
+    </ul>
+    <div class="tip">💡 與 MOIST 二選一即可，依當天保養目標決定。</div>
+  </div>
+
+  <div class="mode m-cool">
+    <div class="head">
+      <div class="glyph">❄️</div>
+      <div class="titles"><h3>⑤ COOL 冷卻冰鎮</h3><div class="en">Cool</div></div>
+      <div class="time">⏱ 約 2 分鐘</div>
+    </div>
+    <ul>
+      <li>金屬面降溫，貼於臉部冰鎮。</li>
+      <li>幫助<b>收縮毛孔</b>、鎮定肌膚、提振精神。</li>
+      <li><b>最適合早上使用</b>，作為保養收尾。</li>
+    </ul>
+    <div class="tip">💡 早晨消水腫＋冰鎮收毛孔，妝感更服貼。</div>
+  </div>
+
+  <!-- 輔助功能 -->
+  <h2 class="sec"><span class="ic">⚡</span>三種輔助功能</h2>
+  <p class="sec-note">在 MOIST 與 BRIGHT UP 模式下可疊加使用。</p>
+  <div class="aux-grid">
+    <div class="aux">
+      <div class="ic">💪</div>
+      <h4>EMS 肌肉訓練</h4>
+      <p>雙波形（5Hz 收放＋25Hz 持續收縮）拉提輪廓。感覺像被橡皮筋輕彈，<b>請從最弱開始</b>。</p>
+      <div class="levels"><div class="lv">弱</div><div class="lv">中</div><div class="lv">強</div></div>
+    </div>
+    <div class="aux">
+      <div class="ic">➕</div>
+      <h4>離子 Ion</h4>
+      <p>以離子作用幫助成分導出（清潔）與導入（保養），是滲透力的核心。</p>
+      <div class="levels"><div class="lv">開</div><div class="lv">關</div></div>
+    </div>
+    <div class="aux">
+      <div class="ic">🌡️</div>
+      <h4>溫感 Warm</h4>
+      <p>溫熱促進吸收、放鬆肌膚。三段溫度可調，亦可關閉不使用。</p>
+      <div class="levels"><div class="lv">38℃</div><div class="lv">42℃</div><div class="lv hot">46℃</div></div>
+    </div>
+  </div>
+
+  <!-- 串聯使用 -->
+  <h2 class="sec"><span class="ic">🔗</span>串聯使用：完整保養流程</h2>
+  <p class="sec-note">模式可自由組合，以下是官方與使用者推薦的早晚黃金順序。</p>
+
+  <div class="flow">
+    <div class="ft night">🌙 晚間保養流程（重點：深層清潔＋滋養）</div>
+    <div class="chain">
+      <div class="step"><span class="n">1</span><span class="e">🧼</span><b>CLEAN</b><span>清潔導出 3min</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><span class="n">2</span><span class="e">🔴</span><b>BOOST</b><span>紅光開通道 2min</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><span class="n">3</span><span class="e">💧</span><b>MOIST ＋ EMS</b><span>保濕拉提 3min</span></div>
+    </div>
+  </div>
+
+  <div class="flow">
+    <div class="ft morn">☀️ 早晨保養流程（重點：消腫＋收毛孔）</div>
+    <div class="chain">
+      <div class="step"><span class="n">1</span><span class="e">💧</span><b>MOIST ＋ EMS</b><span>保濕消水腫 3min</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><span class="n">2</span><span class="e">❄️</span><b>COOL</b><span>冰鎮收毛孔 2min</span></div>
+    </div>
+  </div>
+  <div class="op">
+    <p>🟢 <b>彈性提醒：</b>不一定要每步都做、每個模式也不必做滿時間。時間趕時，挑當天最需要的 1–2 個模式即可。想美白的日子，可把 MOIST 換成 <b>BRIGHT UP（搭配維他命 C）</b>。</p>
+  </div>
+
+  <!-- 充電 -->
+  <h2 class="sec"><span class="ic">🔋</span>充電與保養</h2>
+  <div class="panel">
+    <div class="kv"><div class="k">充電時間</div><div>約 <b>3 小時</b>，紅燈亮起代表充電中，紅燈熄滅即完成。</div></div>
+    <div class="kv"><div class="k">無法邊充邊用</div><div>充電時不能使用，需充飽後拔線操作。</div></div>
+    <div class="kv"><div class="k">續航力</div><div>約一週充電 2 次（依使用頻率）。</div></div>
+    <div class="kv"><div class="k">低電量提示</div><div>使用中若 WARM 下方小插頭圖示<b>閃紅光</b>，表示快沒電。</div></div>
+    <div class="kv"><div class="k">清潔保養</div><div>每次用完擦淨金屬導電片，保持離子釋放效果；全機可水洗，避免沖到充電孔。</div></div>
+  </div>
+
+  <!-- 注意事項 -->
+  <h2 class="sec"><span class="ic">🚨</span>注意事項</h2>
+  <div class="panel warn">
+    <ul style="margin:0">
+      <li><b>避開部位：</b>勿用於上眼皮、喉結等敏感處。</li>
+      <li><b>敏感肌可用：</b>但 EMS 務必從<b>最弱強度</b>開始適應。</li>
+      <li><b>需手握感應條：</b>手離開金屬條即自動斷電，屬正常設計。</li>
+      <li><b>溫感勿過久停留：</b>46℃ 較熱，同一部位不要久停，避免不適。</li>
+      <li>裝心律調節器、孕期或皮膚有傷口者，使用 EMS 前請先諮詢醫師。</li>
+    </ul>
+  </div>
+
+  <footer>
+    本指南整理自 Panasonic 官方與使用者實測分享，僅供參考；實際操作以隨機<b>原廠說明書</b>為準。<br>
+    參考來源：
+    <a href="https://www.panasonic.com.hk/beauty/zh/EH-SS85">Panasonic 香港官方</a> ·
+    <a href="https://susanwutst.com/003-2/">Susan 實測</a> ·
+    <a href="https://wisheskiller.com/panasonic-ionboost/">林飛比玩美誌</a> ·
+    <a href="https://bonnybuyjapan.com/blogs/%E6%96%B0%E8%81%9E/%E7%BE%8E%E5%AE%B9%E5%B0%88%E5%AE%B6%E6%8E%A8%E4%BB%8B%E8%92%B8%E8%87%89%E6%A9%9F">Bonny Buy Japan</a>
+  </footer>
+
+</div>
+</body>
+</html>
